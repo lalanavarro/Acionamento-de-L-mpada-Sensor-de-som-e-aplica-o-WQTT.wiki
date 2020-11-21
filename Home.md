@@ -8,29 +8,29 @@ O projeto tem o objetivo de trazer comodidade com ênfase as pessoas que possuem
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/foto1.jpeg)
 
 ### Metodologia:
-#### 1. Montamos um esquema elétrico, para conectar a lâmpada com a rede elétrica e o módulo relé fazendo o papel de interruptor;
+1. Montamos um esquema elétrico, para conectar a lâmpada com a rede elétrica e o módulo relé fazendo o papel de interruptor;
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/foto2.jpeg)
-#### 2. Utilizamos o arduino uno somente para alimentar o módulo relé e o sensor de som, devido o arduino ser 5v e a NodeMCU ser 3v;
-#### 3. Ajustamos a sensibilidade do sensor de som com o auxílio de uma chave de fenda, rode ao sentido anti-horário até o led do sensor apagar, em seguida, bata uma palma e verifique se o led acende com o barulho, se sim, pronto, já está configurado;
-#### 4. Simulação da montagem - Protoboard:
+2. Utilizamos o arduino uno somente para alimentar o módulo relé e o sensor de som, devido o arduino ser 5v e a NodeMCU ser 3v;
+3. Ajustamos a sensibilidade do sensor de som com o auxílio de uma chave de fenda, rode ao sentido anti-horário até o led do sensor apagar, em seguida, bata uma palma e verifique se o led acende com o barulho, se sim, pronto, já está configurado;
+4. Simulação da montagem - Protoboard:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/protoboard.png)
-#### 5. Simulação da montagem - Esquemático:
+5. Simulação da montagem - Esquemático:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/esquematico.png)
-#### 6. [Simulação no TinkerCAD com Sensor de Aproximação](https://www.tinkercad.com/things/an6L1agjQni-projeto-arduino/editel?sharecode=rR72lpfUJwGPeOaz0PvzAcrz9bTcgyxpMjJjAKXTaWI)
+6. [Simulação no TinkerCAD com Sensor de Aproximação](https://www.tinkercad.com/things/an6L1agjQni-projeto-arduino/editel?sharecode=rR72lpfUJwGPeOaz0PvzAcrz9bTcgyxpMjJjAKXTaWI)
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/tinkercad.jpeg)
-#### 7. Fluxograma:
+7. Fluxograma:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/fluxograma_arduino.png)
 ### Lista de Materiais:
-1 - Arduino Uno R3;
-2 - NodeMCU ESP8266;
-3 - Módulo Relé;
-4 - Sensor de Som (KY - 038);
-5 - Jumpers macho-macho - macho-fêmea;
-6 - Soquete para lâmpada;
-7 - Lâmpada 110w;
-8 - Fio de cobre;
+1 - Arduino Uno R3;<br/>
+2 - NodeMCU ESP8266;<br/>
+3 - Módulo Relé;<br/>
+4 - Sensor de Som (KY - 038);<br/>
+5 - Jumpers macho-macho - macho-fêmea;<br/>
+6 - Soquete para lâmpada;<br/>
+7 - Lâmpada 110w;<br/>
+8 - Fio de cobre;<br/>
 
-Valor médio gasto: R$ 200,00
+Valor médio gasto: R$ 200,00<br/>
 
 ### Código:
 
