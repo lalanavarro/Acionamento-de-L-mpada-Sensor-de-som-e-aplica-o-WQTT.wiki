@@ -25,8 +25,12 @@ O projeto tem o objetivo de trazer comodidade com ênfase as pessoas que possuem
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/tinkercad.jpeg)
 
 7. Fluxograma:
+
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/fluxograma_arduino.png)
-### Lista de Materiais:
+
+
+### Lista de Materiais
+
 1 - Arduino Uno R3;<br/>
 2 - NodeMCU ESP8266;<br/>
 3 - Módulo Relé;<br/>
@@ -53,7 +57,7 @@ Não foi possível fazer uma simulação no Tinkercad com o sensor de som, devid
 
 [Youtube](https://youtu.be/AsnAcQ-Gx_c)
 
-### Fonte:
+### Fonte
 
 1 - [FilipeFlop](https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/)<br/>
 2 - [CloudMQTT Documentação](https://www.cloudmqtt.com/docs/index.html)<br/>
