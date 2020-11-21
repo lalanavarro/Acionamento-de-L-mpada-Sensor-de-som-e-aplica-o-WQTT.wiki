@@ -24,7 +24,7 @@ O projeto tem o objetivo de trazer comodidade com ênfase as pessoas que possuem
 6. [Simulação no TinkerCAD com Sensor de Aproximação](https://www.tinkercad.com/things/an6L1agjQni-projeto-arduino/editel?sharecode=rR72lpfUJwGPeOaz0PvzAcrz9bTcgyxpMjJjAKXTaWI)
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/tinkercad.jpeg)
 
-7. Fluxograma:
+7. Fluxograma
 
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/fluxograma_arduino.png)
 
