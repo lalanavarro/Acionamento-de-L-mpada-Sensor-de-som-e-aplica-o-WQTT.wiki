@@ -10,14 +10,20 @@ O projeto tem o objetivo de trazer comodidade com ênfase as pessoas que possuem
 ### Metodologia
 1. Montamos um esquema elétrico, para conectar a lâmpada com a rede elétrica e o módulo relé fazendo o papel de interruptor;
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/foto2.jpeg)
+
 2. Utilizamos o arduino uno somente para alimentar o módulo relé e o sensor de som, devido o arduino ser 5v e a NodeMCU ser 3v;
+
 3. Ajustamos a sensibilidade do sensor de som com o auxílio de uma chave de fenda, rode ao sentido anti-horário até o led do sensor apagar, em seguida, bata uma palma e verifique se o led acende com o barulho, se sim, pronto, já está configurado;
+
 4. Simulação da montagem - Protoboard:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/protoboard.png)
+
 5. Simulação da montagem - Esquemático:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/esquematico.png)
+
 6. [Simulação no TinkerCAD com Sensor de Aproximação](https://www.tinkercad.com/things/an6L1agjQni-projeto-arduino/editel?sharecode=rR72lpfUJwGPeOaz0PvzAcrz9bTcgyxpMjJjAKXTaWI)
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/tinkercad.jpeg)
+
 7. Fluxograma:
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/fluxograma_arduino.png)
 ### Lista de Materiais:
