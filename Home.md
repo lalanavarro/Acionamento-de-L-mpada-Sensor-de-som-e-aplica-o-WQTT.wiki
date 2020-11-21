@@ -55,14 +55,16 @@ O objetivo proposto foi alcançado com sucesso. A vantagem de utilizá-lo é a c
 Porém, podemos ver que possui uma desvantagem, por exemplo, numa festa de aniversário, esse tipo de sistema se torna inviável, dependendo da situação, acreditamos para melhorias do escopo seria trocar o sensor de som por um sensor de aproximação, logo, não teria esse tipo de desconforto e traria benefícios da mesma forma.
 Não foi possível fazer uma simulação no Tinkercad com o sensor de som, devido não ter o sensor na biblioteca deles, então, na simulação foi utilizado um sensor de aproximação.
 
+
+
 [Youtube](https://youtu.be/AsnAcQ-Gx_c)
 
 ### Fonte
 
-1 - [FilipeFlop](https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/)<br/>
-2 - [CloudMQTT Documentação](https://www.cloudmqtt.com/docs/index.html)<br/>
-3 - [ESP8266 com MQTT controlando lâmpada ligada em outro ESP - Infortrônica para Zumbis](https://www.youtube.com/watch?v=oX4ttJEULmA&t=511s)<br/>
-4 - [Ligando lampada através da internet com esp32 e mqtt - TI Trocando Idéias](https://www.youtube.com/watch?v=BsDtD-NvtLU&t=762s)<br/>
+1.[FilipeFlop](https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/)<br/>
+2.[CloudMQTT Documentação](https://www.cloudmqtt.com/docs/index.html)<br/>
+3.[ESP8266 com MQTT controlando lâmpada ligada em outro ESP - Infortrônica para Zumbis](https://www.youtube.com/watch?v=oX4ttJEULmA&t=511s)<br/>
+4.[Ligando lampada através da internet com esp32 e mqtt - TI Trocando Idéias](https://www.youtube.com/watch?v=BsDtD-NvtLU&t=762s)<br/>
 
 
 
@@ -89,3 +91,5 @@ Não foi possível fazer uma simulação no Tinkercad com o sensor de som, devid
 
 
 
+
+***
