@@ -1,4 +1,3 @@
-## NodeMCU - ESP8266 - Acender Lâmpada com Palmas e MQTT
 
 Larissa Navarro, Barbara Mota Resende e Willian Franca Costa
 
