@@ -3,11 +3,11 @@
 Larissa Navarro, Barbara Mota Resende e Willian Franca Costa
 
 
-### Objetivo:
+### Objetivo
 O projeto tem o objetivo de trazer comodidade com ênfase as pessoas que possuem mobilidade reduzida. A proposta foi desenvolver um projeto em que acendesse a lâmpada com palmas e com um dispositivo móvel com o auxílio do protocolo MQTT.
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/foto1.jpeg)
 
-### Metodologia:
+### Metodologia
 1. Montamos um esquema elétrico, para conectar a lâmpada com a rede elétrica e o módulo relé fazendo o papel de interruptor;
 ![](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/foto2.jpeg)
 2. Utilizamos o arduino uno somente para alimentar o módulo relé e o sensor de som, devido o arduino ser 5v e a NodeMCU ser 3v;
@@ -34,12 +34,12 @@ Valor médio gasto: R$ 200,00<br/>
 
 ### [Código](https://github.com/lalanavarro/NodeMCU-ESP8266---Acender-lampada-com-palmas-e-MQTT/blob/main/Projeto_lampada.ino)
 
-###Resultados
+### Resultados
 
 O projeto consiste em ligar a lâmpada com a palma da mão com o auxílio de um sensor de som (KY – 038) em consonância com o módulo relé que substitui o interruptor e transmite energia à lâmpada e também através de um dispositivo móvel, que foi possível através da utilização do protocolo MQTT, utilizamos o CloudMQTT para criar uma instância e mandar a mensagem “on” ao broker. A programação foi pensada de uma forma que, se ligarmos a lâmpada com a palma da mão, podemos desligar com o dispositivo e vise e versa.
 O principal problema foi na configuração do sensor de som, que por padrão, assim que conectado ao Arduino via cabo USB na máquina, já vem ativado e muito sensível, ou seja, só pelo fato de respirar, um som é detectável, a lâmpada não apagava de forma nenhuma. Para configurá-lo é necessário rodar no sentido anti-horário o ajuste de sensibilidade, até o LED do sensor apagar, logo, se houver algum barulho (semelhante a de uma palma) e acender, o sensor está configurado corretamente.
 
-###Conclusão
+### Conclusão
 
 O objetivo proposto foi alcançado com sucesso. A vantagem de utilizá-lo é a comodidade, não é necessário levantar-se do sofá ou da mesa de jantar para ligar o interruptor por exemplo, isso foi pensado em ênfase para pessoas com mobilidade reduzida.
 Porém, podemos ver que possui uma desvantagem, por exemplo, numa festa de aniversário, esse tipo de sistema se torna inviável, dependendo da situação, acreditamos para melhorias do escopo seria trocar o sensor de som por um sensor de aproximação, logo, não teria esse tipo de desconforto e traria benefícios da mesma forma.
@@ -49,10 +49,10 @@ Não foi possível fazer uma simulação no Tinkercad com o sensor de som, devid
 
 ### Fonte:
 
-1 - [FilipeFlop](https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/)
-2 - [CloudMQTT Documentação](https://www.cloudmqtt.com/docs/index.html)
-3 - [ESP8266 com MQTT controlando lâmpada ligada em outro ESP - Infortrônica para Zumbis](https://www.youtube.com/watch?v=oX4ttJEULmA&t=511s)
-4 - [Ligando lampada através da internet com esp32 e mqtt - TI Trocando Idéias](https://www.youtube.com/watch?v=BsDtD-NvtLU&t=762s)
+1 - [FilipeFlop](https://www.filipeflop.com/blog/sensor-de-som-acender-luz-palmas/)<br/>
+2 - [CloudMQTT Documentação](https://www.cloudmqtt.com/docs/index.html)<br/>
+3 - [ESP8266 com MQTT controlando lâmpada ligada em outro ESP - Infortrônica para Zumbis](https://www.youtube.com/watch?v=oX4ttJEULmA&t=511s)<br/>
+4 - [Ligando lampada através da internet com esp32 e mqtt - TI Trocando Idéias](https://www.youtube.com/watch?v=BsDtD-NvtLU&t=762s)<br/>
 
 
 
