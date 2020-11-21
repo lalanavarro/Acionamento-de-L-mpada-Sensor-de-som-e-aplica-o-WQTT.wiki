@@ -55,9 +55,7 @@ O objetivo proposto foi alcançado com sucesso. A vantagem de utilizá-lo é a c
 Porém, podemos ver que possui uma desvantagem, por exemplo, numa festa de aniversário, esse tipo de sistema se torna inviável, dependendo da situação, acreditamos para melhorias do escopo seria trocar o sensor de som por um sensor de aproximação, logo, não teria esse tipo de desconforto e traria benefícios da mesma forma.
 Não foi possível fazer uma simulação no Tinkercad com o sensor de som, devido não ter o sensor na biblioteca deles, então, na simulação foi utilizado um sensor de aproximação.
 
-
-
-[Youtube](https://youtu.be/AsnAcQ-Gx_c)
+### [Youtube](https://youtu.be/AsnAcQ-Gx_c)
 
 ### Fonte
 
